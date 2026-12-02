@@ -1,5 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Kitten Showdown entry: writes the 1024x1024 JPEG to /output/entry.png.
+
 // Cutest Kitten Picture Showdown entry.
 // Writes the 1024x1024 ginger kitten JPEG to /output/entry.png.
 // One image, one entry: the kitten is the whole submission.
